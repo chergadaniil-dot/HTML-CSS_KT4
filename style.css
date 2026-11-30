@@ -3,33 +3,27 @@
   margin: 0;
   padding: 0;
 }
+
 body {
   height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #1e1e1e; 
-}
-.loader {
-  position: relative;
-  width: 280px;
-  height: 280px;
-  border-radius: 50%; 
-  border: 6px solid #444444; 
-  overflow: hidden; 
+  overflow: hidden;
   background: linear-gradient(
     to bottom,
-    transparent 0%,
-    transparent 65%,
-    #555555 65%,
-    #555555 100%
+    #87ceeb 0%,
+    #87ceeb 65%,
+    #4caf50 65%,
+    #4caf50 75%,
+    #555555 75%,
+    #555555 95%,
+    #4caf50 95%,
+    #4caf50 100%
   );
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  position: relative;
 }
 .car {
   position: absolute;
-  bottom: 65px; 
-  left: -220px; 
+  bottom: 18vh; 
+  left: -200px; 
   width: 200px;
   height: 45px;
   background-color: #e53935;
@@ -37,7 +31,7 @@ body {
   box-shadow: 
     inset -6px 0 0 #fff176,
     inset 5px 0 0 #ff8a80;
-  animation: drive-loop 2.2s linear infinite;
+  animation: drive 3s ease-out forwards;
 }
 .car::before {
   content: "";
