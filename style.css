@@ -26,21 +26,6 @@ body {
   );
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
-.loader::before {
-  content: "";
-  position: absolute;
-  bottom: 42px;
-  left: 0;
-  width: 100%;
-  height: 4px;
-  background: repeating-linear-gradient(
-    to right,
-    #ffffff 0px,
-    #ffffff 25px,
-    transparent 25px,
-    transparent 50px
-  );
-}
 .car {
   position: absolute;
   bottom: 65px; 
