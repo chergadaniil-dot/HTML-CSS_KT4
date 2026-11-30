@@ -95,6 +95,6 @@ body {
     left: -220px; 
   }
   100% {
-    left: 100%; 
+    left: calc(100% - 50px)
   }
 }
